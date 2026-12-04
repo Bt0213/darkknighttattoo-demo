@@ -3,90 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Darknight Tattooz Puri | Professional & Hygienic Tattoo Studio in Puri</title>
+<title>Darknight Tattooz Puri | Premium Tattoo Studio in Puri</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#0a0a0a;color:#fff}
+body{background:#000;color:#fff;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
-.top{background:#ff2d55;text-align:center;padding:8px;font-size:13px;font-weight:700}
-header{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#0a0a0a;z-index:10;border-bottom:1px solid #222}
-.logo{font-size:20px;font-weight:900;line-height:1}.logo span{color:#ff2d55}
-.call-btn{background:#ff2d55;color:#fff;padding:10px 18px;border-radius:30px;font-weight:700;font-size:14px}
-.hero{padding:30px 20px;text-align:center}
-.hero h1{font-size:38px;line-height:1.1}.hero h1 span{color:#ff2d55}
-.hero p{color:#bbb;margin:14px 0;line-height:1.6}
-.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
-.badges b{background:#1c1c1c;padding:7px 12px;border-radius:20px;font-size:12px;border:1px solid #333}
-.btns{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
-.btn{padding:13px 22px;border-radius:30px;font-weight:800;font-size:14px}
-.btn-pink{background:#ff2d55;color:#fff}.btn-white{background:#fff;color:#000}.btn-green{background:#25D366;color:#fff}
-section{padding:28px 20px;max-width:900px;margin:auto}
-h2{font-size:24px;margin-bottom:6px}h2 span{color:#ff2d55}.sub{color:#999;font-size:14px;margin-bottom:16px}
+.top{background:#111;text-align:center;padding:8px;font-size:11px;letter-spacing:3px;color:#888;border-bottom:1px solid #222}
+header{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(0,0,0,.9);backdrop-filter:blur(10px);z-index:10;border-bottom:1px solid #222}
+.logo{font-size:18px;font-weight:900;letter-spacing:2px}.logo span{color:#fff}
+.call-btn{background:#fff;color:#000;padding:10px 18px;border-radius:30px;font-weight:800;font-size:13px}
+.hero{position:relative;padding:70px 20px 40px;text-align:center;background:radial-gradient(circle at 50% 0%, #1a1a1a 0%, #000 70%);overflow:hidden}
+.hero-bg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:110px;font-weight:900;line-height:.85;color:transparent;-webkit-text-stroke:1px #2a2a2a;white-space:nowrap;pointer-events:none;user-select:none;letter-spacing:2px}
+.hero-content{position:relative;z-index:2}
+.hero h1{font-size:44px;line-height:.95;letter-spacing:1px;text-transform:uppercase}
+.hero h1 span{color:transparent;-webkit-text-stroke:1.5px #fff}
+.hero p{color:#aaa;margin:16px auto;max-width:520px;line-height:1.6;font-size:15px}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+.badges b{background:#111;padding:8px 14px;border-radius:20px;font-size:11px;letter-spacing:1px;border:1px solid #2a2a2a;color:#ddd}
+.btns{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.btn{padding:14px 24px;border-radius:30px;font-weight:800;font-size:14px}
+.btn-white{background:#fff;color:#000}.btn-outline{background:transparent;color:#fff;border:1px solid #444}.btn-green{background:#25D366;color:#fff}
+section{padding:30px 20px;max-width:900px;margin:auto}
+h2{font-size:26px;margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}h2 span{color:#666}.sub{color:#777;font-size:13px;margin-bottom:18px;letter-spacing:.5px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#151515;border:1px solid #262626;border-radius:16px;padding:16px}
-.card b{font-size:16px}.card p{color:#aaa;font-size:13px;margin-top:6px;line-height:1.5}.card .price{color:#ff2d55;font-weight:800;margin-top:8px}
+.card{background:#0d0d0d;border:1px solid #222;border-radius:16px;padding:18px}
+.card b{font-size:16px;letter-spacing:.3px}.card p{color:#888;font-size:13px;margin-top:6px;line-height:1.5}.card .price{color:#fff;font-weight:800;margin-top:10px;font-size:15px}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.gallery img{width:100%;height:180px;object-fit:cover;border-radius:14px}
-.info{background:#151515;border-radius:16px;padding:18px;line-height:1.8;font-size:14px}
-.info b{color:#ff2d55}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:14px;filter:grayscale(20%);border:1px solid #222}
+.info{background:#0d0d0d;border:1px solid #222;border-radius:16px;padding:20px;line-height:1.8;font-size:14px}
+.info b{color:#fff}
 .float{position:fixed;bottom:16px;left:16px;right:16px;display:flex;gap:10px;z-index:20}
 .float a{flex:1;text-align:center;padding:14px;border-radius:30px;font-weight:800}
-footer{text-align:center;padding:20px;color:#666;font-size:12px;padding-bottom:90px}
-@media(max-width:500px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}.logo{font-size:17px}}
+footer{text-align:center;padding:20px;color:#555;font-size:12px;padding-bottom:90px;letter-spacing:1px}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.hero h1{font-size:34px}.hero-bg{font-size:68px}.logo{font-size:15px}}
 </style>
 </head>
 <body>
-<div class="top">PROFESSIONAL & HYGIENIC TATTOO STUDIO - PURI</div>
+<div class="top">PREMIUM &bull; HYGIENIC &bull; PURI</div>
 <header><div class="logo">DARKNIGHT <span>TATTOOZ</span></div><a class="call-btn" href="tel:9439715931">Call Now</a></header>
 
 <div class="hero">
+<div class="hero-bg">DARK KNIGHT<br>TATTOO</div>
+<div class="hero-content">
 <h1>Ink Your Skin.<br><span>Own Your Story.</span></h1>
-<p>Darknight Tattooz - Puri's Professional & Hygienic Tattoo & Piercing Studio. Custom designs, clean work, friendly vibe.</p>
-<div class="badges"><b>Professional</b><b>Hygienic</b><b>Custom Design</b><b>Puri Local</b></div>
+<p>Darknight Tattooz - Puri's Premium Tattoo & Piercing Studio. Custom designs, clean work, dark vibe.</p>
+<div class="badges"><b>PROFESSIONAL</b><b>HYGIENIC</b><b>CUSTOM DESIGN</b><b>PURI</b></div>
 <div class="btns">
-<a class="btn btn-pink" href="tel:9439715931">Call Now</a>
+<a class="btn btn-white" href="tel:9439715931">Call Now</a>
 <a class="btn btn-green" href="https://wa.me/919439715931?text=Hi%20Darknight%20Tattooz%2C%20I%20want%20a%20tattoo%20in%20Puri">WhatsApp Booking</a>
-<a class="btn btn-white" href="#services">View Prices</a>
+<a class="btn btn-outline" href="#services">View Prices</a>
 </div>
-<p style="font-size:13px;margin-top:12px">Puri, Odisha | Mob: 94397 15931, 75045 94546</p>
+<p style="font-size:12px;margin-top:14px;color:#666">PURI, ODISHA | 94397 15931, 75045 94546</p>
+</div>
 </div>
 
-<section><h2>Our <span>Work</span></h2><p class="sub">Real work from Darknight Tattooz Puri</p>
+<section><h2>Our <span>Work</span></h2><p class="sub">REAL WORK FROM DARKNIGHT TATTOOZ PURI</p>
 <div class="gallery">
-<img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=600&q=80">
-<img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=600&q=80">
-<img src="https://images.unsplash.com/photo-1562963222-1a90f5f5a0e6?w=600&q=80">
-<img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=600&q=80">
-</div>
-</section>
-
-<section id="services"><h2>Services & <span>Price List</span></h2><p class="sub">Transparent pricing - No hidden charges</p>
-<div class="grid">
-<div class="card"><b>Name Tattoo</b><p>Stylish fonts - Maa, Papa, Partner name.</p><div class="price">Starting Rs.499/-</div></div>
-<div class="card"><b>Small Tattoo</b><p>Butterfly, Om, Heart, Star - Up to 2 inch.</p><div class="price">Starting Rs.999/-</div></div>
-<div class="card"><b>Medium Tattoo</b><p>Forearm, Shoulder - 4 to 6 inch design.</p><div class="price">Starting Rs.1,999/-</div></div>
-<div class="card"><b>Large / Full Sleeve</b><p>Full custom, Black & Grey / Colour.</p><div class="price">Starting Rs.4,999/-</div></div>
-<div class="card"><b>Cover-Up Tattoo</b><p>Want to cover old tattoo?</p><div class="price">Free Consultation</div></div>
-<div class="card"><b>Piercing</b><p>Ear, Nose piercing - Hygienic & Safe.</p><div class="price">Starting Rs.499/-</div></div>
-</div>
-</section>
-
-<section><h2>Visit <span>Us</span></h2>
-<div class="info">
-<b>Darknight Tattooz</b><br>
-Puri, Odisha<br><br>
-<b>Phone:</b> 94397 15931, 75045 94546<br>
-<b>Email:</b> darknighttattooz89@gmail.com<br><br>
-<a href="https://www.google.com/maps/search/?api=1&query=Darknight+Tattooz+Puri" style="background:#fff;color:#000;padding:10px 16px;border-radius:20px;font-weight:800;display:inline-block;margin-top:8px">Google Maps</a>
-<a href="tel:9439715931" style="background:#ff2d55;color:#fff;padding:10px 16px;border-radius:20px;font-weight:800;display:inline-block;margin-top:8px;margin-left:6px">Call Now</a>
-</div>
-</section>
-
-<footer>Made by InkVeda for Darknight Tattooz Puri<br>THE LAST FRIEND OF LIFE - (c) 2026 Darknight Tattooz</footer>
-
-<div class="float">
-<a href="tel:9439715931" style="background:#ff2d55;color:#fff">CALL</a>
-<a href="https://wa.me/919439715931" style="background:#25D366;color:#fff">WhatsApp</a>
-</div>
-</body>
-</html>
+<img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=600&q=80
